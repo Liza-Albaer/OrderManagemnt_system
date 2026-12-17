@@ -1,0 +1,179 @@
+
+===== ShopEase Order Manager =====
+
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 1
+
+--- Product Catalog ---
+ID    Name                      Price   Pricing
+P1    Wireless Mouse           350.00   Standard price
+P2    USB-C Cable              120.00   10% off when buying 5 or more
+P3    Glass Vase               480.00   + 30.00 packaging fee per unit
+P4    Notebook A5               45.00   15% off when buying 10 or more
+P5    Desk Lamp                900.00   Standard price
+P6    Ceramic Mug Set          260.00   + 20.00 packaging fee per unit
+
+Choose an option: 2
+Customer name: Sara Ahmed
+Order ORD-1001 created for Sara Ahmed. Status: PENDING
+
+Choose an option: 3
+Order ID: ORD-1001
+Product ID: P1
+Quantity: 2
+Added 2 x Wireless Mouse to ORD-1001. Now: quantity 2, line total 700.00
+
+Choose an option: 3
+Order ID: ord-1001
+Product ID: p2
+Quantity: 5
+Added 5 x USB-C Cable to ORD-1001. Now: quantity 5, line total 540.00
+
+Choose an option: 3
+Order ID: ORD-1001
+Product ID: P3
+Quantity: 1
+Added 1 x Glass Vase to ORD-1001. Now: quantity 1, line total 510.00
+
+Choose an option: 5
+Order ID: ORD-1001
+----------------------------------------------
+Order: ORD-1001        Customer: Sara Ahmed
+Status: PENDING (Waiting for payment)
+----------------------------------------------
+#   Product               Qty   Line Total
+1   Wireless Mouse          2       700.00
+2   USB-C Cable             5       540.00
+3   Glass Vase              1       510.00
+----------------------------------------------
+Order Total: 1750.00
+
+Choose an option: 6
+Order ID: ORD-1001
+Order total: 1750.00
+Payment method: 1. Cash on Delivery  2. Card  3. Wallet
+Choose method: 2
+Card holder name: Sara Ahmed
+Card number: 4111111111114242
+Available limit: 10000
+Payment successful with Card ending 4242.
+Order total: 1750.00 | Fee: 35.00 | Amount charged: 1785.00
+Order ORD-1001 is now PAID.
+
+Choose an option: 3
+Order ID: ORD-1001
+Product ID: P5
+Quantity: 1
+Error: Items can only be changed while the order is PENDING. Current status: PAID
+
+Choose an option: 7
+Order ID: ORD-1001
+Order ORD-1001 is now SHIPPED.
+
+Choose an option: 9
+Order ID: ORD-1001
+Error: Cannot move order ORD-1001 from SHIPPED to CANCELLED.
+
+Choose an option: 8
+Order ID: ORD-1001
+Order ORD-1001 is now DELIVERED.
+
+Choose an option: 2
+Customer name: Omar Khaled
+Order ORD-1002 created for Omar Khaled. Status: PENDING
+
+Choose an option: 3
+Order ID: ORD-1002
+Product ID: P4
+Quantity: 12
+Added 12 x Notebook A5 to ORD-1002. Now: quantity 12, line total 459.00
+
+Choose an option: 3
+Order ID: ORD-1002
+Product ID: P6
+Quantity: 2
+Added 2 x Ceramic Mug Set to ORD-1002. Now: quantity 2, line total 560.00
+
+Choose an option: 6
+Order ID: ORD-1002
+Order total: 1019.00
+Payment method: 1. Cash on Delivery  2. Card  3. Wallet
+Choose method: 3
+Phone number: 01012345678
+Balance: 800
+Payment declined by Wallet 01012345678. Order ORD-1002 is still PENDING.
+
+Choose an option: 6
+Order ID: ORD-1002
+Order total: 1019.00
+Payment method: 1. Cash on Delivery  2. Card  3. Wallet
+Choose method: 1
+Payment successful with Cash on Delivery.
+Order total: 1019.00 | Fee: 25.00 | Amount charged: 1044.00
+Order ORD-1002 is now PAID.
+
+Choose an option: 9
+Order ID: ORD-1002
+Order ORD-1002 is now CANCELLED.
+Refund: 1019.00 (the payment fee of 25.00 is not refunded)
+
+Choose an option: 7
+Order ID: ORD-1002
+Error: Cannot move order ORD-1002 from CANCELLED to SHIPPED.
+
+Choose an option: 2
+Customer name:
+Error: Customer name cannot be empty.
+
+Choose an option: 2
+Customer name: Mona Hassan
+Order ORD-1003 created for Mona Hassan. Status: PENDING
+
+Choose an option: 6
+Order ID: ORD-1003
+Order total: 0.00
+Payment method: 1. Cash on Delivery  2. Card  3. Wallet
+Choose method: 1
+Error: Cannot pay for an empty order.
+
+Choose an option: 3
+Order ID: ORD-1003
+Product ID: P9
+Error: Product not found: P9
+
+Choose an option: 3
+Order ID: ORD-1003
+Product ID: P5
+Quantity: 6
+Added 6 x Desk Lamp to ORD-1003. Now: quantity 6, line total 5400.00
+
+Choose an option: 6
+Order ID: ORD-1003
+Order total: 5400.00
+Payment method: 1. Cash on Delivery  2. Card  3. Wallet
+Choose method: 1
+Payment declined by Cash on Delivery. Order ORD-1003 is still PENDING.
+
+Choose an option: 4
+Order ID: ORD-1003
+Product ID: P5
+Removed P5 from ORD-1003. New total: 0.00
+
+Choose an option: 10
+Order ID     Customer                Lines        Total Status
+ORD-1001     Sara Ahmed                  3      1750.00 DELIVERED
+ORD-1002     Omar Khaled                 2      1019.00 CANCELLED
+ORD-1003     Mona Hassan                 0         0.00 PENDING
+
+Choose an option: 0
+Goodbye
